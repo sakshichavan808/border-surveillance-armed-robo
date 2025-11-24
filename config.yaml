@@ -1,0 +1,13 @@
+model_path: "yolov8s.pt"
+video_source: 0
+imgsz: 640
+min_conf: 0.35
+border_line: [0, 300, 1280, 300]
+
+telegram:
+  enabled: false
+  bot_token: ""
+  chat_id: ""
+
+speed_threshold_px: 20
+loiter_frames: 150
